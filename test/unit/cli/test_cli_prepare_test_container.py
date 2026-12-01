@@ -1,5 +1,3 @@
-from test.unit.cli.cli_runner import CliRunner
-from test.unit.cli.is_instance_matcher import IsInstance
 from unittest.mock import MagicMock, call
 
 import pytest
@@ -9,6 +7,8 @@ import exasol.slc_ci.lib.prepare_test_container as lib_prepare_test_container
 from exasol.slc_ci.cli.commands.prepare_test_container import prepare_test_container
 from exasol.slc_ci.lib.ci_prepare import CIPrepare
 from exasol.slc_ci.lib.ci_push_test_container import CIPushTestContainer
+from test.unit.cli.cli_runner import CliRunner
+from test.unit.cli.is_instance_matcher import IsInstance
 
 
 @pytest.fixture

@@ -1,13 +1,13 @@
 from pathlib import Path
+
+import pytest
+
+from exasol.slc_ci.lib.ci_test import DBTestRunner, DBTestRunnerProtocol
 from test.contract.test_ci_test import (
     FailingRunDBTestFlavorDBTestsContract,
     SuccessfulFlavorDBTestsContract,
 )
 from test.integration.utils import cleanup_images
-
-import pytest
-
-from exasol.slc_ci.lib.ci_test import DBTestRunner, DBTestRunnerProtocol
 
 
 class TestSuccessfulFlavorDBTestsContract(SuccessfulFlavorDBTestsContract):

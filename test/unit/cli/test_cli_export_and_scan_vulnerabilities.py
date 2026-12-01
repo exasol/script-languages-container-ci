@@ -1,5 +1,3 @@
-from test.unit.cli.cli_runner import CliRunner
-from test.unit.cli.is_instance_matcher import IsInstance
 from unittest.mock import MagicMock, call
 
 import pytest
@@ -16,6 +14,8 @@ from exasol.slc_ci.lib.ci_push import CIPush
 from exasol.slc_ci.lib.ci_security_scan import CISecurityScan
 from exasol.slc_ci.lib.github_access import GithubAccess
 from exasol.slc_ci.model.build_mode import BuildMode
+from test.unit.cli.cli_runner import CliRunner
+from test.unit.cli.is_instance_matcher import IsInstance
 
 
 @pytest.fixture

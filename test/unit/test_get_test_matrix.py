@@ -1,8 +1,8 @@
 import json
-from test.unit.test_env import test_env
 from unittest.mock import MagicMock
 
 from exasol.slc_ci.lib.get_test_matrix import get_test_matrix as lib_get_test_matrix
+from test.unit.test_env import test_env
 
 EXPECTED_VALUES = {
     "include": [

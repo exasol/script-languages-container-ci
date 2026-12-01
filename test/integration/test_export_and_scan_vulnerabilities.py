@@ -4,15 +4,6 @@ import platform
 import shutil
 from enum import Enum
 from pathlib import Path
-from test.integration.tag_infos import (
-    BUILD_NAME,
-    EXPECTED_LOCAL_TAG_INFO_HASHES,
-    EXPECTED_LOCAL_TAG_INFO_RELEASE,
-    EXPECTED_TAG_INFO_HASHES,
-    EXPECTED_TAG_INFO_RELEASE,
-    TagInfo,
-)
-from test.integration.utils import cleanup_images
 
 import docker
 import pytest
@@ -25,6 +16,15 @@ from exasol.slc_ci.lib.export_and_scan_vulnerabilities import (
     export_and_scan_vulnerabilities,
 )
 from exasol.slc_ci.model.build_mode import BuildMode
+from test.integration.tag_infos import (
+    BUILD_NAME,
+    EXPECTED_LOCAL_TAG_INFO_HASHES,
+    EXPECTED_LOCAL_TAG_INFO_RELEASE,
+    EXPECTED_TAG_INFO_HASHES,
+    EXPECTED_TAG_INFO_RELEASE,
+    TagInfo,
+)
+from test.integration.utils import cleanup_images
 
 
 class GithubAccessMock:

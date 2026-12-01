@@ -1,10 +1,10 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from test.integration.utils import cleanup_images
 
 import pytest
 
 from exasol.slc_ci.lib.ci_export import CIExport
+from test.integration.utils import cleanup_images
 
 
 @pytest.mark.parametrize("goal", ["release", "base_test_build_run"])

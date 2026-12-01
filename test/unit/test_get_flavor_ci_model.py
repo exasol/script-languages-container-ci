@@ -1,9 +1,8 @@
-from test.unit.test_env import test_env
-
 import pytest
 from pydantic import ValidationError
 
 import exasol.slc_ci.lib.get_flavor_ci_model as lib_get_flavor_ci_model
+from test.unit.test_env import test_env
 
 
 def test_get_flavor_ci_model(build_config_with_flavor_environment):

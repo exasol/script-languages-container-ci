@@ -1,10 +1,10 @@
 from pathlib import Path
-from test.asserts import not_raises
-from test.integration.utils import cleanup_images
 
 import pytest
 
 from exasol.slc_ci.lib.ci_build import CIBuild
+from test.asserts import not_raises
+from test.integration.utils import cleanup_images
 
 testdata = [
     (
