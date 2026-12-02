@@ -1,6 +1,5 @@
 import json
 from pathlib import Path
-from test.unit.test_env import test_env
 from unittest.mock import MagicMock, Mock, call
 
 from exasol.slc_ci.lib.ci_build import CIBuild
@@ -11,6 +10,7 @@ from exasol.slc_ci.lib.export_and_scan_vulnerabilities import (
     export_and_scan_vulnerabilities as lib_export_and_scan_vulnerabilities,
 )
 from exasol.slc_ci.model.build_mode import BuildMode
+from test.unit.test_env import test_env
 
 
 def test_export_and_scan_vulnerabilities_ci_normal(

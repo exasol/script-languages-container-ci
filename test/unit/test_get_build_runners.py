@@ -1,10 +1,10 @@
 import json
-from test.unit.test_env import test_env
 from unittest.mock import MagicMock
 
 from exasol.slc_ci.lib.get_build_runners import (
     get_build_runners as lib_get_build_runners,
 )
+from test.unit.test_env import test_env
 
 
 def test_get_build_runners(build_config_with_flavor_environment):

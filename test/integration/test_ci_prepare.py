@@ -1,7 +1,6 @@
 import datetime
 import os
 from pathlib import Path
-from test.integration.utils import cleanup_images
 
 from exasol_integration_test_docker_environment.cli.options.system_options import (
     DEFAULT_OUTPUT_DIRECTORY,
@@ -10,6 +9,7 @@ from exasol_integration_test_docker_environment.lib.logging import luigi_log_con
 
 from exasol.slc_ci.lib.ci_build import CIBuild
 from exasol.slc_ci.lib.ci_prepare import CIPrepare
+from test.integration.utils import cleanup_images
 
 
 def test(flavors_path, mock_settings_env_vars, tmp_test_dir):

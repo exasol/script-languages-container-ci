@@ -1,10 +1,11 @@
 import logging
 import os
 from tempfile import TemporaryDirectory
-from test.integration.fixtures import *
-from test.unit.fixtures import *
 from unittest import mock
 from unittest.mock import MagicMock
+
+from test.integration.fixtures import *
+from test.unit.fixtures import *
 
 script_path = Path(__file__).absolute().parent
 

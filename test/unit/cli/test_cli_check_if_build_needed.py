@@ -1,5 +1,3 @@
-from test.unit.cli.cli_runner import CliRunner
-from test.unit.cli.is_instance_matcher import IsInstance
 from unittest.mock import MagicMock, call
 
 import pytest
@@ -10,6 +8,8 @@ from exasol.slc_ci.cli.commands.check_if_build_needed import check_if_build_need
 from exasol.slc_ci.lib.git_access import GitAccess
 from exasol.slc_ci.lib.github_access import GithubAccess
 from exasol.slc_ci.model.github_event import GithubEvent
+from test.unit.cli.cli_runner import CliRunner
+from test.unit.cli.is_instance_matcher import IsInstance
 
 
 @pytest.fixture

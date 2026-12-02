@@ -1,6 +1,5 @@
 import os
 from pathlib import Path
-from test.unit.test_env import test_env
 from unittest.mock import Mock, call
 
 import pytest
@@ -9,6 +8,7 @@ from exasol.slc.models.accelerator import Accelerator
 from exasol.slc_ci.lib.ci_prepare import CIPrepare
 from exasol.slc_ci.lib.ci_test import CIExecuteTest
 from exasol.slc_ci.lib.run_tests import run_tests
+from test.unit.test_env import test_env
 
 
 @pytest.fixture

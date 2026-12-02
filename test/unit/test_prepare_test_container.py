@@ -1,4 +1,3 @@
-from test.unit.test_env import test_env
 from unittest.mock import Mock, call
 
 from exasol.slc_ci.lib.ci_prepare import CIPrepare
@@ -6,6 +5,7 @@ from exasol.slc_ci.lib.ci_push_test_container import CIPushTestContainer
 from exasol.slc_ci.lib.prepare_test_container import (
     prepare_test_container as lib_prepare_test_container,
 )
+from test.unit.test_env import test_env
 
 
 def test_prepare_test_container(build_config_environment):

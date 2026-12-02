@@ -1,8 +1,7 @@
-from test.unit.test_env import test_env
-
 import pytest
 
 from exasol.slc_ci.model.build_config_model import BuildConfig
+from test.unit.test_env import test_env
 
 
 @pytest.fixture

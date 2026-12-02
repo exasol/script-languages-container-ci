@@ -1,11 +1,11 @@
 import platform
-from test.integration.utils import cleanup_images
 
 from exasol_integration_test_docker_environment.testing.docker_registry import (
     LocalDockerRegistryContextManager,
 )
 
 from exasol.slc_ci.lib.ci_push_test_container import CIPushTestContainer
+from test.integration.utils import cleanup_images
 
 
 def test(
