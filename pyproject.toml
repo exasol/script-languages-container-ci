@@ -1,6 +1,6 @@
 [project]
 name = "exasol-script-languages-container-ci"
-version = "5.4.0"
+version = "5.4.1"
 description = "Implements CI builds for script-language-container."
 
 requires-python = ">=3.11.5, <3.14"
